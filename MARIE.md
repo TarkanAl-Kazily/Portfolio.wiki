@@ -1,0 +1,3 @@
+MARIE stands for Machine Architecture that is Really Intuitive and Easy, and is a simulation of a basic computer architecture. I wrote this in Java during my Junior year of high school. It features 16 bit registers to read from memory, add, subtract, and execute commands. In the repository there is a basic program to multiply two factors together.  
+
+(Click here to see MARIE)[https://github.com/TarkanAl-Kazily/MARIE]!
